@@ -107,8 +107,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/standardnotes/app.git
-        tag: '@standardnotes/desktop@3.203.4'
-        commit: 74b8ab14b8c21995b5cec3e7ab610735b8e59f7b
+        tag: '@standardnotes/desktop@3.203.5'
+        commit: 54b474b309bc4a3bd51fa2fe5f761ccfa0553c20
         x-checker-data:
           type: anitya
           project-id: 146681
