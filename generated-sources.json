@@ -5463,9 +5463,9 @@
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/authenticator/-/authenticator-2.4.12.tgz",
-        "sha512": "328355947066da586acf07295ccb5d939dee24a995eabf337406eee60887fd4cac31edeabbcfc8373e4295f92c5a3f93f5e11e4848605fab69d002b677eb716b",
-        "dest-filename": "authenticator-QHN0YW5kYXJkbm90ZXMvYXV0aGVudGljYXRvckBucG06Mi40LjEy-da56d8fc2f.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/authenticator/-/authenticator-2.5.0.tgz",
+        "sha512": "d1a0f275e8d37da82ffc2a0891eaefd6f1ad8af980524565f4311bc5b2349c3d5a77a5e373f270acd6ce3b9067fc1431571e6827d83ac9870e8aa254442dce6b",
+        "dest-filename": "authenticator-QHN0YW5kYXJkbm90ZXMvYXV0aGVudGljYXRvckBucG06Mi41LjA=-5fe62b17b9.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
@@ -5477,16 +5477,16 @@
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/bold-editor/-/bold-editor-1.7.11.tgz",
-        "sha512": "415d3726792c6469a52ba4c0ddfcb8ce1c10111c650fa1351a86ff35fd0c4e1f0bb8a317713cad3da995dd5b5c5d414fe664b73eda33552528116dda82a53d20",
-        "dest-filename": "bold-editor-QHN0YW5kYXJkbm90ZXMvYm9sZC1lZGl0b3JAbnBtOjEuNy4xMQ==-ca37a9eeef.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/bold-editor/-/bold-editor-1.8.0.tgz",
+        "sha512": "e2b03ffc1782fed5e89afa01698cfce91b331ff95fd398ae5b08ae2d3ed1db4afaa85dc323dad1bf989e4020f61fffb9815f906482604e78c842e60c6c81cc2b",
+        "dest-filename": "bold-editor-QHN0YW5kYXJkbm90ZXMvYm9sZC1lZGl0b3JAbnBtOjEuOC4w-e1c04f42f9.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/classic-code-editor/-/classic-code-editor-1.6.12.tgz",
-        "sha512": "688173b2bc89f995470c2a6ee83f3d002aee34d103987da027f14da01da0f98ff17cd663936d652e1a01be75632ff77d0d1dd7b53f51d1d795523477e47c10b3",
-        "dest-filename": "classic-code-editor-QHN0YW5kYXJkbm90ZXMvY2xhc3NpYy1jb2RlLWVkaXRvckBucG06MS42LjEy-53e7f6b1ad.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/classic-code-editor/-/classic-code-editor-1.7.0.tgz",
+        "sha512": "2cade3c9eab59655501d43eed9c20d95c5eadaed086643b502ca068baece60b3fd3834e4f172a4c2fdba4ac7bb999832e577d94e07beef4bc6a11fab84fee4b8",
+        "dest-filename": "classic-code-editor-QHN0YW5kYXJkbm90ZXMvY2xhc3NpYy1jb2RlLWVkaXRvckBucG06MS43LjA=-6e6f8f8578.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
@@ -5603,37 +5603,37 @@
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/markdown-basic/-/markdown-basic-1.7.12.tgz",
-        "sha512": "a5f35368cd363b7915ef50d95704a0fe9420022c61959e97df9d20a59ba2cc93def2795b3984f31edd913edf589ff20b5e0b45fa228f28fdc2a490372e730d6a",
-        "dest-filename": "markdown-basic-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tYmFzaWNAbnBtOjEuNy4xMg==-61fdfe83bc.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/markdown-basic/-/markdown-basic-1.8.0.tgz",
+        "sha512": "7348a9a64a0de6ed3a54850559d25dd0c57c527fceb11fd7689e6568f04ec93c25e4c3ce748017b13b22ab4303e593e1e63cb1d3ba3647bc4183f92621dd5b2c",
+        "dest-filename": "markdown-basic-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tYmFzaWNAbnBtOjEuOC4w-821a15d466.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/markdown-hybrid/-/markdown-hybrid-1.8.11.tgz",
-        "sha512": "34a7fc7f4b00e90f2ecda0282147f73ffe1ab5e8e4ce6f0bd92df090c39e975b367c2fbadc254999a979414e84cddac7ea6ab4304d28c4db8871c6a8392c3dbd",
-        "dest-filename": "markdown-hybrid-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24taHlicmlkQG5wbToxLjguMTE=-c6c9aea18d.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/markdown-hybrid/-/markdown-hybrid-1.9.0.tgz",
+        "sha512": "09b6dd339746cfef7a29310709d037316ab6f6d7be9cc51e8d0623423ae07ac0c8b5463887e5253ffa442fd1332d6a564daece61712992f9c017e11ba1197897",
+        "dest-filename": "markdown-hybrid-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24taHlicmlkQG5wbToxLjkuMA==-b4bbbfb603.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/markdown-math/-/markdown-math-1.5.12.tgz",
-        "sha512": "c5aab7d01426d5cdb85c6bf56440d78bc96bd5189ff84e32b11fb1a0f8c55c866b9533d49d6d0a5c084d9b9a4fce0cbfa621241636647ae85a5024c96f421abb",
-        "dest-filename": "markdown-math-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tbWF0aEBucG06MS41LjEy-286190f5a2.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/markdown-math/-/markdown-math-1.6.0.tgz",
+        "sha512": "d92e5b3aff890088ea9f5a1dbc54671814cee513700931ce113e0d16ce51407db9ad4a4f7de8448391c051cb2909eddad28b601047d9300d3277827ec8ce2a35",
+        "dest-filename": "markdown-math-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tbWF0aEBucG06MS42LjA=-3c9a51c05c.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/markdown-minimal/-/markdown-minimal-1.4.12.tgz",
-        "sha512": "bb198c86c38a8f60f5a1ee48a88b181e185e7d896300e4803574691f835f850d0ac8d720120f6bcf1f18c590d62d086de401db8b1539a5de32e93fb38805eeea",
-        "dest-filename": "markdown-minimal-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tbWluaW1hbEBucG06MS40LjEy-203ee9e147.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/markdown-minimal/-/markdown-minimal-1.5.0.tgz",
+        "sha512": "f1ecd1ea853bc77e67e93ce545f75d047feec6eeaedf758e3539678494edd908668c990141019cf1b4d86b95b100d0873e644bd82046f9da47b90cabc43fce53",
+        "dest-filename": "markdown-minimal-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tbWluaW1hbEBucG06MS41LjA=-0246ca028c.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/markdown-visual/-/markdown-visual-1.4.15.tgz",
-        "sha512": "29862cdfc599ceb0226a638e8fa3f0fca7ee967b69c945254aed213351a5e7df11a3748be6840e379178760a06c535957a4fd3e99013356d7fc2b1e88b032d2e",
-        "dest-filename": "markdown-visual-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tdmlzdWFsQG5wbToxLjQuMTU=-680c48e326.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/markdown-visual/-/markdown-visual-1.5.0.tgz",
+        "sha512": "289ac051e6c8f33db1022591a9f17f4e61ba70ab2b15a55d77ce332bf1b5f5992f6c5cc87980aa44f0bf388a02979c79b1c90caa52bcb9aca6de3eb0198960fa",
+        "dest-filename": "markdown-visual-QHN0YW5kYXJkbm90ZXMvbWFya2Rvd24tdmlzdWFsQG5wbToxLjUuMA==-b184651c83.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
@@ -5673,9 +5673,9 @@
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/rich-text/-/rich-text-1.9.12.tgz",
-        "sha512": "4e3a96b6e608dc48c5b2f5c1b4e13ed66f3c1a1f0b9ae326ee40f4f6af8fb4c19da2a691da611a7d01728220c13074c27d836521f9d4412ef64a4e4addf5f658",
-        "dest-filename": "rich-text-QHN0YW5kYXJkbm90ZXMvcmljaC10ZXh0QG5wbToxLjkuMTI=-e363d7b7dc.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/rich-text/-/rich-text-1.10.0.tgz",
+        "sha512": "77597b480fb897643528dd20c881b1ac72b9f4beea051a1a1abf69b5a8cc54bb00ee5c829ae348a11a5fcbbd2bb9709db755686116ef6cb504e35db90110bc93",
+        "dest-filename": "rich-text-QHN0YW5kYXJkbm90ZXMvcmljaC10ZXh0QG5wbToxLjEwLjA=-3d7d29b4fd.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
@@ -5715,9 +5715,9 @@
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/simple-task-editor/-/simple-task-editor-1.6.14.tgz",
-        "sha512": "dacf2e670893fa06d6d58b627b14dde082d4c3e7ed4e7b0617c87eb4a825428aff0de17863257fb62c76795a3219cae64264910560caf65ce31fca0e75c62a5a",
-        "dest-filename": "simple-task-editor-QHN0YW5kYXJkbm90ZXMvc2ltcGxlLXRhc2stZWRpdG9yQG5wbToxLjYuMTQ=-168a1cc10d.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/simple-task-editor/-/simple-task-editor-1.7.0.tgz",
+        "sha512": "d06d0826648e91cf1aaa34b150c75c97dc43990aba49b0cc4023187484ddebe6342f2eb71f2a5aa70c4ca601cad1a95a073a0cf22b8d9c22f3b51580750f0463",
+        "dest-filename": "simple-task-editor-QHN0YW5kYXJkbm90ZXMvc2ltcGxlLXRhc2stZWRpdG9yQG5wbToxLjcuMA==-4e06d4e757.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
@@ -5750,9 +5750,9 @@
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@standardnotes/spreadsheets/-/spreadsheets-1.8.13.tgz",
-        "sha512": "36244b6a438c097580d8acba7b616504368d63815d386e67325f72a066806c7b7b8e2c1810fa64423e6f10ce12626788adfdaa3b2447ff65faf2714ff73bcefc",
-        "dest-filename": "spreadsheets-QHN0YW5kYXJkbm90ZXMvc3ByZWFkc2hlZXRzQG5wbToxLjguMTM=-318abfedb7.tgz",
+        "url": "https://registry.npmjs.org/@standardnotes/spreadsheets/-/spreadsheets-1.9.0.tgz",
+        "sha512": "a50e65c432710981e478d7571eace39568d72e06ebc06baadc7146e50f603824f27b8cb6032299d56ca15e6f0353a3ec02867a4912dce652b299087b718cbf87",
+        "dest-filename": "spreadsheets-QHN0YW5kYXJkbm90ZXMvc3ByZWFkc2hlZXRzQG5wbToxLjkuMA==-ee166bb768.tgz",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
@@ -21627,7 +21627,7 @@
     {
         "type": "git",
         "url": "https://github.com/standardnotes/component-relay.git",
-        "commit": "893561d2dc72cd3c66f071b3a509b8b7dcd721de",
+        "commit": "632daf1ac731e77bb1bc0ef8db21160868de6048",
         "dest": "flatpak-node/tmp/component-relay"
     },
     {
@@ -21639,7 +21639,7 @@
     {
         "type": "git",
         "url": "https://github.com/standardnotes/editor-kit.git",
-        "commit": "80f3080594c46a84e6a1689984fbc985ddd44a8f",
+        "commit": "fc7d1121f553cbb4cfb577d46c44cae07c87a511",
         "dest": "flatpak-node/tmp/editor-kit"
     },
     {
@@ -21680,8 +21680,8 @@
     },
     {
         "type": "inline",
-        "contents": "{\"repo_dir_rel\": \"../../tmp/component-relay\", \"resolution\": \"@standardnotes/component-relay@https://github.com/standardnotes/component-relay.git#commit=893561d2dc72cd3c66f071b3a509b8b7dcd721de\", \"checksum\": \"f51fa8eb4be8897bb736ace2512e443ca13d0737bbd609cddc2bb0d58b729b63c788558132816cfc064190e67c89297bccd210bbee94ef3f4ec92db8cdd42ac8\"}",
-        "dest-filename": "component-relay-Z2l0-f51fa8eb4b.git",
+        "contents": "{\"repo_dir_rel\": \"../../tmp/component-relay\", \"resolution\": \"@standardnotes/component-relay@https://github.com/standardnotes/component-relay.git#commit=632daf1ac731e77bb1bc0ef8db21160868de6048\", \"checksum\": \"319096eabc42bb6ece0c33746e41a9359c79a39e639aac3f8865972a562c0d19b36c5a918ec476a09a11dee8aa2806310121c30cac986e9d0fe2665f18a4ad89\"}",
+        "dest-filename": "component-relay-Z2l0-319096eabc.git",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
@@ -21692,8 +21692,8 @@
     },
     {
         "type": "inline",
-        "contents": "{\"repo_dir_rel\": \"../../tmp/editor-kit\", \"resolution\": \"@standardnotes/editor-kit@https://github.com/standardnotes/editor-kit.git#commit=80f3080594c46a84e6a1689984fbc985ddd44a8f\", \"checksum\": \"6fea312f76da2f581cddb78cd057ef5ba98b1f962504e53ec3abaf41c52df5e1b6316fe69bff9b1b73f9b7efd439386c1670db84b56c6259fc36e08aca29a352\"}",
-        "dest-filename": "editor-kit-Z2l0-6fea312f76.git",
+        "contents": "{\"repo_dir_rel\": \"../../tmp/editor-kit\", \"resolution\": \"@standardnotes/editor-kit@https://github.com/standardnotes/editor-kit.git#commit=fc7d1121f553cbb4cfb577d46c44cae07c87a511\", \"checksum\": \"c10dfa06cbf83085fa3beaff16c8bba9b53bab5125a8ebc990cd35bca778b62348503b5d314ba6acfcf694c8eeae477ae93ee2a485a70770927d1cdd893cd2ba\"}",
+        "dest-filename": "editor-kit-Z2l0-c10dfa06cb.git",
         "dest": "flatpak-node/yarn-berry/cache/locator"
     },
     {
