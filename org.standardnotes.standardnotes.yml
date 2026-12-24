@@ -120,6 +120,11 @@ modules:
       - type: file
         path: org.standardnotes.standardnotes.desktop
 
+      # Fix: Window doesn't show on COSMIC Comp unless forced to use Xwayland
+      # https://github.com/standardnotes/app/pull/3090
+      - type: patch
+        path: patches/add_fallback_revealer_for_linux.patch
+
   - name: start-script
     buildsystem: simple
     build-commands:
