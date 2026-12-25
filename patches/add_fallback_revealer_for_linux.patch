@@ -1,0 +1,23 @@
+diff --git a/packages/desktop/app/javascripts/Main/Window.ts b/packages/desktop/app/javascripts/Main/Window.ts
+index 66452beee0d..0d0b3ad2717 100644
+--- a/packages/desktop/app/javascripts/Main/Window.ts
++++ b/packages/desktop/app/javascripts/Main/Window.ts
+@@ -98,9 +98,16 @@ export async function createWindowState({
+     window.webContents.send(MessageToWebApp.WindowBlurred, null)
+   })
+ 
+-  window.once('ready-to-show', () => {
++  let revealed = false
++  const reveal = () => {
++    if (revealed) return
++    revealed = true
+     window.show()
+-  })
++  }
++  window.once('ready-to-show', reveal)
++  if (process.platform === 'linux') {
++    window.webContents.once('did-finish-load', reveal)
++  }
+ 
+   window.on('close', (event) => {
+     if (!appState.willQuitApp && (isMac() || services.trayManager.shouldMinimizeToTray())) {
